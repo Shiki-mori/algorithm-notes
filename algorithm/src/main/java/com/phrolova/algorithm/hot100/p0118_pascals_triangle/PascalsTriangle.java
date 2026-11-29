@@ -1,7 +1,5 @@
 package com.phrolova.algorithm.hot100.p0118_pascals_triangle;
 
-import com.phrolova.algorithm.hot100.common.ListNode;
-
 import java.util.*;
 
 public class PascalsTriangle {
@@ -56,7 +54,7 @@ public class PascalsTriangle {
     }
 
     // -------------------------------------
-    // O(1)空间
+    // O(1)额外空间
 
     public List<List<Integer>> generate(int numRows) {
         List<List<Integer>> res = new ArrayList<>();
