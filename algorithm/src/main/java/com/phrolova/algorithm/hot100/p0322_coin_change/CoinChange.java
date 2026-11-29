@@ -6,7 +6,7 @@ public class CoinChange {
 
     /*
     dp[i]=凑到i需要的最少硬币个数
-    dp[i]=min(dp[i-a]+1),a是小于i的最大值
+    dp[i]=min(dp[i-a]+1),a 取遍 coins 中所有 <= i 的面额
 
     dp[0]=0
      */
