@@ -47,6 +47,23 @@ public class ClimbingStairs {
         return pre2;
     }
 
+    // -----------------------------------------
+    // 二刷
+    public int climbStairs1(int n) {
+        int dp1 = 1;
+        if (n == 1) {
+            return dp1;
+        }
+        int dp2 = 2;
+        int dp = dp2;
+        for (int i = 3; i < n + 1; i++) {
+            dp = dp1 + dp2;
+            dp1 = dp2;
+            dp2 = dp;
+        }
+        return dp;
+    }
+
     public static void main(String[] args) {
     }
 }
