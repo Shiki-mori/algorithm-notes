@@ -1,7 +1,5 @@
 package com.phrolova.algorithm.hot100.p0300_longest_increasing_subsequence;
 
-import java.util.Arrays;
-
 public class LongestIncreasingSubsequence {
     // 动态规划
     /*
@@ -63,7 +61,7 @@ public class LongestIncreasingSubsequence {
             // 最终left=right时退出，第一个>=num的位置为left
             // tails的有效部分为[0,len)
             // 初始设right=len。这个范围中找到的left小于len或者等于len
-            // left<len:说明找到了，nums[left]比num大，用num替换tails[left]
+            // left<len:说明找到了，tails[left]>=num，用num替换tails[left]
             tails[left] = num;
             if (left == len) {
                 len++;
