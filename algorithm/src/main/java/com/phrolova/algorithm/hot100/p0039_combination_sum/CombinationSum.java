@@ -50,7 +50,7 @@ class CombinationSumDFS {
             res.add(new ArrayList<>(path));
             return;
         }
-        if (i == candidates.length || remain < 0) {
+        if (i == candidates.length || candidates[i] > remain) {
             return;
         }
 
