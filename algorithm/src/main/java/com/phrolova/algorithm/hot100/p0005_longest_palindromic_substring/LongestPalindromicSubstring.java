@@ -29,7 +29,7 @@ public class LongestPalindromicSubstring {
                 } else if (len <= 3) {
                     dp[i][j] = true;
                 } else {
-                    dp[i][j] = dp[i + 1][j - 1] && s.charAt(i) == s.charAt(j);
+                    dp[i][j] = dp[i + 1][j - 1];
                 }
                 // 当前找到的最长回文子串
                 if (dp[i][j] && len > maxLen) {
