@@ -16,8 +16,8 @@
 
 | 题目 | 二刷 | 结果 | 卡点（一句话） | 下次复习 |
 | --- | --- | --- | --- | --- |
-| [1 两数之和](p0001_two_sum/) | |  | | |
-| [49 字母异位词分组](p0049_group_anagrams/) | |  | | |
+| [1 两数之和](p0001_two_sum/) | 12-17 | C | | 12-18 |
+| [49 字母异位词分组](p0049_group_anagrams/) | 12-17 | C | 没想清 map 存什么，把计数数组当成 value（应为 key=`Arrays.toString(计数)`，value=该组单词列表）；误以为 `getOrDefault` 会把默认值存进 map | 12-18 |
 | [128 最长连续序列](p0128_longest_consecutive_sequence/) | |  | | |
 
 ## 双指针
