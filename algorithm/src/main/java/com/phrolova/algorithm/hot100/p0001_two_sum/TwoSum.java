@@ -1,5 +1,9 @@
 package com.phrolova.algorithm.hot100.p0001_two_sum;
 
+import java.util.Arrays;
+import java.util.HashMap;
+import java.util.Map;
+
 public class TwoSum {
 
     // -----------------------------------------
